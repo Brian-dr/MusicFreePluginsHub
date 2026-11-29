@@ -82,11 +82,6 @@
       "version": "1.2.1"
     },
     {
-      "name": "mg",
-      "url": "https://13413.kstore.vip/yuanli/xiaomi.js",
-      "version": "1.2.1"
-    },
-    {
       "name": "歌曲宝",
       "url": "https://gitee.com/kevinr/tvbox/raw/master/musicfree/plugins/gequbao.js",
       "version": "0.0.7"
